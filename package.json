@@ -35,7 +35,7 @@
     "zod": "^4.4.3"
   },
   "devDependencies": {
-    "@changesets/cli": "^3.2.0",
+    "@changesets/cli": "^3.1.0",
     "@eslint/js": "^9.39.4",
     "@hono/node-server": "^1.14.0",
     "@tailwindcss/vite": "^4.3.0",
